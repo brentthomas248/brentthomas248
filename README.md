@@ -1,10 +1,20 @@
 # Brent Showalter
 
-I build software around real business workflows: useful interfaces, data pipelines and tests that make failures easier to find.
-
-My work spans Python, TypeScript and interactive web applications. I’m interested in the whole path from understanding an operating problem to building, explaining and improving the tool that solves it.
+I build backend tools in Python and TypeScript. A question I keep coming back to is how you know when software can safely act on a model’s answer.
 
 ## Selected work
+
+### Relay · When should a retry ship?
+
+A test refund should have been $40. A retry returned $34 and passed the guard. I built Relay to trace decisions like this across 884 local model responses. On 144 held-out prompts, guided retries added three correct decisions and six accepted errors. My recommendation was to hold the rollout.
+
+[Replay the refund](https://brentthomas248.github.io/relay/) · [Read the experiment](https://github.com/brentthomas248/relay/blob/main/docs/holdout.md) · [Inspect the source](https://github.com/brentthomas248/relay)
+
+### Demand forecasting · From raw data to an evaluated model
+
+An academic forecasting project with Python/PySpark feature engineering, gradient-boosted models and rolling-origin evaluation. Includes reproducible setup, baseline comparisons and documented limitations.
+
+[Explore the project](https://github.com/brentthomas248/shotgun-demand-forecasting)
 
 ### Handrail · An interactive partnership proposal
 
@@ -23,12 +33,6 @@ I founded Arms Inventory and build its product for firearm dealers working with 
 An interactive brand studio with independently selectable color and typography directions. Built to help a business compare options in context and communicate a choice, with a plain-text handoff.
 
 [Try the studio](https://brentthomas248.github.io/dfb-brand/studio.html) · [Inspect the source](https://github.com/brentthomas248/dfb-brand)
-
-### Demand forecasting · From raw data to an evaluated model
-
-An academic forecasting project with Python/PySpark feature engineering, gradient-boosted models and rolling-origin evaluation. Includes reproducible setup, baseline comparisons and documented limitations.
-
-[Explore the project](https://github.com/brentthomas248/shotgun-demand-forecasting)
 
 ## Merged open-source contributions
 
